@@ -18,7 +18,7 @@ the completed code for this guide will be available in the **dev guide** branch.
 
 the configuration for a new column is in lib/config/column-config.js
 
-`
+```
 export const COLUMNS = [
     {
         title: [
@@ -41,4 +41,4 @@ export const COLUMNS = [
         type: 'poll'
     },
 ]
-`
+```
